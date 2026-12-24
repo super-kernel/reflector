@@ -107,7 +107,7 @@ bool(false)
 
 ## 文档
 
-开发者文档用完整示例介绍每个入口、缓存规则、容器和门面：[SuperKernel Reflector](https://github.com/super-kernel/.github/blob/main/docs/components/reflector.zh-CN.md)。
+开发者文档用完整示例介绍每个入口、缓存规则、容器和门面：[SuperKernel Reflector](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/reflector.md)。
 
 ## 许可证
 
