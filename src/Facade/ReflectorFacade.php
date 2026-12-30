@@ -29,9 +29,12 @@ use SuperKernel\Contract\ReflectorInterface;
 use UnitEnum;
 
 /**
+ * Calls the reflector that ReflectorProvider created last, for code that cannot receive ReflectorInterface by
+ * injection; it raises a LogicException until the provider has run.
+ *
  * @mixin ReflectorInterface
  *
- * @method static ReflectionClass          reflectClass(object|string $class)
+ * @method static ReflectionClass<object>  reflectClass(object|string $class)
  * @method static ReflectionClassConstant  reflectClassConstant(object|string $class, string $constant)
  * @method static ReflectionConstant       reflectConstant(string $name)
  * @method static ReflectionEnum           reflectEnum(UnitEnum|string $class)
