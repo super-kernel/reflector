@@ -77,7 +77,7 @@ Build the project and run the script:
 
 ```bash
 skernel build
-php bin/reflect.php
+skernel php bin/reflect.php
 ```
 
 It prints:
