@@ -77,7 +77,7 @@ var_dump($method === new Reflector()->reflectMethod(Invoice::class, 'total'));
 
 ```bash
 skernel build
-php bin/reflect.php
+skernel php bin/reflect.php
 ```
 
 它会打印：
